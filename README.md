@@ -1,8 +1,8 @@
 ### About Me:
 - 👋 Hi, I'm Venkatesh Mundra, a Passionate Coder from India.
-- 👨‍🎓 Final Year B.Tech IT student at BVCOE, Pune.
-- 🛠️ MERN Stack developer actively looking for job.
-- 🧭 Currently learning Data Structures and Algorithms in C++.
+- 👨‍🎓 AWS Certified Developer Associate with 1+ years of experience in AWS, DevOps, CI/CD automation
+- 🛠️ MERN Stack developer.
+- 🧭 Currently learning DSA & AWS.
 - 📫 How to reach me: [venkateshmundra2901@gmail.com](mailto:venkateshmundra2901@gmail.com)
 
 ### Connect With Me:
